@@ -14652,11 +14652,11 @@
       "RedCards": 0,
       "MOTM": "No",
       "GKOTM": "No",
-      "GKGoalsConceded": "N/A",
+      "GKGoalsConceded": 5,
       "Notes": null,
-      "GKPlayingTime": "Did not play as GK",
-      "GKQualifyingAppearance": null,
-      "GKCleanSheet": null
+      "GKPlayingTime": "Full match",
+      "GKQualifyingAppearance": 1,
+      "GKCleanSheet": 0
     },
     {
       "PerformanceID": "PS-000000000560",
@@ -14670,11 +14670,11 @@
       "RedCards": 0,
       "MOTM": "No",
       "GKOTM": "No",
-      "GKGoalsConceded": 5,
+      "GKGoalsConceded": "N/A",
       "Notes": null,
-      "GKPlayingTime": "Full match",
-      "GKQualifyingAppearance": 1,
-      "GKCleanSheet": 0
+      "GKPlayingTime": "Did not play as GK",
+      "GKQualifyingAppearance": null,
+      "GKCleanSheet": null
     },
     {
       "PerformanceID": "PS-000000000561",
