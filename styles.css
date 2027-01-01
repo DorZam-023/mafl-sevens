@@ -12,3 +12,5 @@
 .squad-crest{margin:0 0 16px}
 .squad-logo{width:100px;height:100px}
 @media(max-width:620px){.club-logo{width:24px;height:24px}.team-name{gap:4px}.table-logo,.stat-logo{width:24px;height:24px}.card-logo{width:54px;height:54px}.team-crest{width:56px;height:56px}}
+
+.stat-team{display:block;font-size:.8rem;opacity:.8;margin-top:3px}.stat-phases{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0}.stat-phases label{display:flex;align-items:center;gap:6px}.stat-sort{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px}.stat-sort:focus-visible{outline:2px solid currentColor}
