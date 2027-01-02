@@ -2356,7 +2356,7 @@
       "PlayerName": "Abhijith Vadapurath Sunil",
       "Position": "Outfield",
       "Active": "Yes",
-      "PhotoFileName": null
+      "PhotoFileName": "photos/P00251.webp"
     },
     {
       "PlayerID": "P00252",
@@ -2775,7 +2775,7 @@
       "CompetitionType": "Knockout",
       "Season": "2026/27",
       "Division": null,
-      "Active": "Yes"
+      "Active": "No"
     },
     {
       "CompetitionID": "C007",
@@ -2783,7 +2783,7 @@
       "CompetitionType": "Cup",
       "Season": "2026/27",
       "Division": null,
-      "Active": "Yes"
+      "Active": "No"
     },
     {
       "CompetitionID": "C008",
@@ -2791,7 +2791,7 @@
       "CompetitionType": "Super Cup",
       "Season": "2026/27",
       "Division": null,
-      "Active": "Yes"
+      "Active": "No"
     }
   ],
   "fixtures": [
@@ -2802,14 +2802,16 @@
       "Matchday": 1,
       "HomeTeamID": "T007",
       "AwayTeamID": "T008",
-      "Date": "2026-10-06T00:00:00",
+      "Date": "2026-10-06",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 1,
       "AwayScore": 1,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000002",
@@ -2818,14 +2820,16 @@
       "Matchday": 1,
       "HomeTeamID": "T010",
       "AwayTeamID": "T004",
-      "Date": "2026-10-06T00:00:00",
+      "Date": "2026-10-06",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 3,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000003",
@@ -2834,14 +2838,16 @@
       "Matchday": 1,
       "HomeTeamID": "T003",
       "AwayTeamID": "T009",
-      "Date": "2026-10-07T00:00:00",
+      "Date": "2026-10-07",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 0,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000004",
@@ -2850,14 +2856,16 @@
       "Matchday": 1,
       "HomeTeamID": "T002",
       "AwayTeamID": "T001",
-      "Date": "2026-10-07T00:00:00",
+      "Date": "2026-10-07",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 1,
       "AwayScore": 4,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000005",
@@ -2866,14 +2874,16 @@
       "Matchday": 1,
       "HomeTeamID": "T005",
       "AwayTeamID": "T011",
-      "Date": "2026-10-13T00:00:00",
+      "Date": "2026-10-13",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 1,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000006",
@@ -2882,14 +2892,16 @@
       "Matchday": 1,
       "HomeTeamID": "T012",
       "AwayTeamID": "T006",
-      "Date": "2026-10-13T00:00:00",
+      "Date": "2026-10-13",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 8,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000007",
@@ -2898,14 +2910,16 @@
       "Matchday": 2,
       "HomeTeamID": "T001",
       "AwayTeamID": "T007",
-      "Date": "2026-10-14T00:00:00",
+      "Date": "2026-10-14",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 4,
       "AwayScore": 2,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000008",
@@ -2914,14 +2928,16 @@
       "Matchday": 2,
       "HomeTeamID": "T009",
       "AwayTeamID": "T010",
-      "Date": "2026-10-14T00:00:00",
+      "Date": "2026-10-14",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 5,
       "AwayScore": 3,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000009",
@@ -2930,14 +2946,16 @@
       "Matchday": 2,
       "HomeTeamID": "T006",
       "AwayTeamID": "T005",
-      "Date": "2026-10-20T00:00:00",
+      "Date": "2026-10-20",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 4,
       "AwayScore": 5,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000010",
@@ -2946,14 +2964,16 @@
       "Matchday": 2,
       "HomeTeamID": "T008",
       "AwayTeamID": "T002",
-      "Date": "2026-10-20T00:00:00",
+      "Date": "2026-10-20",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 3,
       "AwayScore": 6,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000011",
@@ -2962,14 +2982,16 @@
       "Matchday": 2,
       "HomeTeamID": "T004",
       "AwayTeamID": "T003",
-      "Date": "2026-10-21T00:00:00",
+      "Date": "2026-10-21",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 3,
       "AwayScore": 4,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000012",
@@ -2978,14 +3000,16 @@
       "Matchday": 2,
       "HomeTeamID": "T011",
       "AwayTeamID": "T012",
-      "Date": "2026-10-21T00:00:00",
+      "Date": "2026-10-21",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 3,
       "AwayScore": 1,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000013",
@@ -2994,14 +3018,16 @@
       "Matchday": 3,
       "HomeTeamID": "T007",
       "AwayTeamID": "T002",
-      "Date": "2026-10-27T00:00:00",
+      "Date": "2026-10-27",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 8,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000014",
@@ -3010,14 +3036,16 @@
       "Matchday": 3,
       "HomeTeamID": "T010",
       "AwayTeamID": "T003",
-      "Date": "2026-10-27T00:00:00",
+      "Date": "2026-10-27",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 7,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000015",
@@ -3026,14 +3054,16 @@
       "Matchday": 3,
       "HomeTeamID": "T005",
       "AwayTeamID": "T012",
-      "Date": "2026-10-28T00:00:00",
+      "Date": "2026-10-28",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 8,
       "AwayScore": 1,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000016",
@@ -3042,14 +3072,16 @@
       "Matchday": 3,
       "HomeTeamID": "T008",
       "AwayTeamID": "T001",
-      "Date": "2026-10-28T00:00:00",
+      "Date": "2026-10-28",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 4,
       "AwayScore": 12,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000017",
@@ -3058,14 +3090,16 @@
       "Matchday": 3,
       "HomeTeamID": "T004",
       "AwayTeamID": "T009",
-      "Date": "2026-11-03T00:00:00",
+      "Date": "2026-11-03",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 9,
       "AwayScore": 0,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000018",
@@ -3074,14 +3108,16 @@
       "Matchday": 3,
       "HomeTeamID": "T011",
       "AwayTeamID": "T006",
-      "Date": "2026-11-03T00:00:00",
+      "Date": "2026-11-03",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 1,
       "AwayScore": 9,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000019",
@@ -3090,14 +3126,16 @@
       "Matchday": 1,
       "HomeTeamID": "T002",
       "AwayTeamID": "T003",
-      "Date": "2026-11-10T00:00:00",
+      "Date": "2026-11-10",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 5,
       "AwayScore": 5,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000020",
@@ -3106,14 +3144,16 @@
       "Matchday": 1,
       "HomeTeamID": "T004",
       "AwayTeamID": "T006",
-      "Date": "2026-11-10T00:00:00",
+      "Date": "2026-11-10",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 5,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000021",
@@ -3122,14 +3162,16 @@
       "Matchday": 1,
       "HomeTeamID": "T008",
       "AwayTeamID": "T009",
-      "Date": "2026-11-11T00:00:00",
+      "Date": "2026-11-11",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 3,
       "AwayScore": 6,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000022",
@@ -3138,14 +3180,16 @@
       "Matchday": 1,
       "HomeTeamID": "T010",
       "AwayTeamID": "T012",
-      "Date": "2026-11-11T00:00:00",
+      "Date": "2026-11-11",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 6,
       "AwayScore": 2,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000023",
@@ -3154,14 +3198,16 @@
       "Matchday": 1,
       "HomeTeamID": "T005",
       "AwayTeamID": "T001",
-      "Date": "2026-11-17T00:00:00",
+      "Date": "2026-11-17",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 6,
       "AwayScore": 1,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000024",
@@ -3170,14 +3216,16 @@
       "Matchday": 2,
       "HomeTeamID": "T003",
       "AwayTeamID": "T004",
-      "Date": "2026-11-17T00:00:00",
+      "Date": "2026-11-17",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 5,
       "AwayScore": 5,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000025",
@@ -3186,14 +3234,16 @@
       "Matchday": 1,
       "HomeTeamID": "T011",
       "AwayTeamID": "T007",
-      "Date": "2026-11-18T00:00:00",
+      "Date": "2026-11-18",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 1,
       "AwayScore": 4,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000026",
@@ -3202,14 +3252,16 @@
       "Matchday": 2,
       "HomeTeamID": "T009",
       "AwayTeamID": "T010",
-      "Date": "2026-11-18T00:00:00",
+      "Date": "2026-11-18",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 3,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000027",
@@ -3218,14 +3270,16 @@
       "Matchday": 2,
       "HomeTeamID": "T002",
       "AwayTeamID": "T005",
-      "Date": "2026-11-24T00:00:00",
+      "Date": "2026-11-24",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 1,
       "AwayScore": 7,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000028",
@@ -3234,14 +3288,16 @@
       "Matchday": 2,
       "HomeTeamID": "T001",
       "AwayTeamID": "T006",
-      "Date": "2026-11-24T00:00:00",
+      "Date": "2026-11-24",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 5,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000029",
@@ -3250,14 +3306,16 @@
       "Matchday": 2,
       "HomeTeamID": "T008",
       "AwayTeamID": "T011",
-      "Date": "2026-11-25T00:00:00",
+      "Date": "2026-11-25",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 5,
       "AwayScore": 3,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000030",
@@ -3266,14 +3324,16 @@
       "Matchday": 2,
       "HomeTeamID": "T007",
       "AwayTeamID": "T012",
-      "Date": "2026-11-25T00:00:00",
+      "Date": "2026-11-25",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 7,
       "AwayScore": 3,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000031",
@@ -3282,14 +3342,16 @@
       "Matchday": 3,
       "HomeTeamID": "T006",
       "AwayTeamID": "T002",
-      "Date": "2026-12-01T00:00:00",
+      "Date": "2026-12-01",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 5,
       "AwayScore": 2,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000032",
@@ -3298,14 +3360,16 @@
       "Matchday": 3,
       "HomeTeamID": "T004",
       "AwayTeamID": "T001",
-      "Date": "2026-12-01T00:00:00",
+      "Date": "2026-12-01",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 8,
       "AwayScore": 6,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000033",
@@ -3314,14 +3378,16 @@
       "Matchday": 3,
       "HomeTeamID": "T005",
       "AwayTeamID": "T003",
-      "Date": "2026-12-02T00:00:00",
+      "Date": "2026-12-02",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 2,
       "AwayScore": 3,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": 1,
+      "AwayOwnGoalsBenefited": 0
     },
     {
       "FixtureID": "F00000034",
@@ -3330,14 +3396,16 @@
       "Matchday": 3,
       "HomeTeamID": "T010",
       "AwayTeamID": "T007",
-      "Date": "2026-12-02T00:00:00",
+      "Date": "2026-12-02",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 1,
       "AwayScore": 6,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000035",
@@ -3346,14 +3414,16 @@
       "Matchday": 3,
       "HomeTeamID": "T012",
       "AwayTeamID": "T008",
-      "Date": "2026-12-09T00:00:00",
+      "Date": "2026-12-09",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 3,
       "AwayScore": 5,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000036",
@@ -3362,14 +3432,16 @@
       "Matchday": 4,
       "HomeTeamID": "T002",
       "AwayTeamID": "T001",
-      "Date": "2026-12-09T00:00:00",
+      "Date": "2026-12-09",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 6,
       "AwayScore": 10,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000037",
@@ -3378,14 +3450,16 @@
       "Matchday": 3,
       "HomeTeamID": "T011",
       "AwayTeamID": "T009",
-      "Date": "2026-12-16T00:00:00",
+      "Date": "2026-12-16",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 3,
       "AwayScore": 12,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000038",
@@ -3394,14 +3468,16 @@
       "Matchday": 4,
       "HomeTeamID": "T008",
       "AwayTeamID": "T007",
-      "Date": "2026-12-16T00:00:00",
+      "Date": "2026-12-16",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": 5,
       "AwayScore": 3,
       "Played": "Yes",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000039",
@@ -3410,14 +3486,16 @@
       "Matchday": 4,
       "HomeTeamID": "T003",
       "AwayTeamID": "T006",
-      "Date": "2027-01-19T00:00:00",
+      "Date": "2027-01-19",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000040",
@@ -3426,14 +3504,16 @@
       "Matchday": 4,
       "HomeTeamID": "T005",
       "AwayTeamID": "T004",
-      "Date": "2027-01-19T00:00:00",
+      "Date": "2027-01-19",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000041",
@@ -3442,14 +3522,16 @@
       "Matchday": 4,
       "HomeTeamID": "T009",
       "AwayTeamID": "T012",
-      "Date": "2027-01-20T00:00:00",
+      "Date": "2027-01-20",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000042",
@@ -3458,14 +3540,16 @@
       "Matchday": 4,
       "HomeTeamID": "T011",
       "AwayTeamID": "T010",
-      "Date": "2027-01-20T00:00:00",
+      "Date": "2027-01-20",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000043",
@@ -3474,14 +3558,16 @@
       "Matchday": 5,
       "HomeTeamID": "T001",
       "AwayTeamID": "T003",
-      "Date": "2027-01-26T00:00:00",
+      "Date": "2027-01-26",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000044",
@@ -3490,14 +3576,16 @@
       "Matchday": 5,
       "HomeTeamID": "T006",
       "AwayTeamID": "T005",
-      "Date": "2027-01-26T00:00:00",
+      "Date": "2027-01-26",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000045",
@@ -3506,14 +3594,16 @@
       "Matchday": 5,
       "HomeTeamID": "T007",
       "AwayTeamID": "T009",
-      "Date": "2027-01-27T00:00:00",
+      "Date": "2027-01-27",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000046",
@@ -3522,14 +3612,16 @@
       "Matchday": 5,
       "HomeTeamID": "T012",
       "AwayTeamID": "T011",
-      "Date": "2027-01-27T00:00:00",
+      "Date": "2027-01-27",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000047",
@@ -3538,14 +3630,16 @@
       "Matchday": 5,
       "HomeTeamID": "T004",
       "AwayTeamID": "T002",
-      "Date": "2027-02-02T00:00:00",
+      "Date": "2027-02-02",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000048",
@@ -3554,14 +3648,16 @@
       "Matchday": 6,
       "HomeTeamID": "T001",
       "AwayTeamID": "T005",
-      "Date": "2027-02-02T00:00:00",
+      "Date": "2027-02-02",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000049",
@@ -3570,14 +3666,16 @@
       "Matchday": 5,
       "HomeTeamID": "T010",
       "AwayTeamID": "T008",
-      "Date": "2027-02-03T00:00:00",
+      "Date": "2027-02-03",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000050",
@@ -3586,14 +3684,16 @@
       "Matchday": 6,
       "HomeTeamID": "T007",
       "AwayTeamID": "T011",
-      "Date": "2027-02-03T00:00:00",
+      "Date": "2027-02-03",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000051",
@@ -3602,14 +3702,16 @@
       "Matchday": 6,
       "HomeTeamID": "T006",
       "AwayTeamID": "T004",
-      "Date": "2027-02-09T00:00:00",
+      "Date": "2027-02-09",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000052",
@@ -3618,14 +3720,16 @@
       "Matchday": 6,
       "HomeTeamID": "T003",
       "AwayTeamID": "T002",
-      "Date": "2027-02-09T00:00:00",
+      "Date": "2027-02-09",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000053",
@@ -3634,14 +3738,16 @@
       "Matchday": 6,
       "HomeTeamID": "T012",
       "AwayTeamID": "T010",
-      "Date": "2027-02-11T00:00:00",
+      "Date": "2027-02-11",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000054",
@@ -3650,14 +3756,16 @@
       "Matchday": 6,
       "HomeTeamID": "T009",
       "AwayTeamID": "T008",
-      "Date": "2027-02-11T00:00:00",
+      "Date": "2027-02-11",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000055",
@@ -3666,14 +3774,16 @@
       "Matchday": 7,
       "HomeTeamID": "T005",
       "AwayTeamID": "T002",
-      "Date": "2027-02-16T00:00:00",
+      "Date": "2027-02-16",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000056",
@@ -3682,14 +3792,16 @@
       "Matchday": 7,
       "HomeTeamID": "T006",
       "AwayTeamID": "T001",
-      "Date": "2027-02-16T00:00:00",
+      "Date": "2027-02-16",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000057",
@@ -3698,14 +3810,16 @@
       "Matchday": 7,
       "HomeTeamID": "T011",
       "AwayTeamID": "T008",
-      "Date": "2027-02-17T00:00:00",
+      "Date": "2027-02-17",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000058",
@@ -3714,14 +3828,16 @@
       "Matchday": 7,
       "HomeTeamID": "T012",
       "AwayTeamID": "T007",
-      "Date": "2027-02-17T00:00:00",
+      "Date": "2027-02-17",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000059",
@@ -3730,14 +3846,16 @@
       "Matchday": 7,
       "HomeTeamID": "T004",
       "AwayTeamID": "T003",
-      "Date": "2027-02-23T00:00:00",
+      "Date": "2027-02-23",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000060",
@@ -3746,14 +3864,16 @@
       "Matchday": 8,
       "HomeTeamID": "T002",
       "AwayTeamID": "T006",
-      "Date": "2027-02-23T00:00:00",
+      "Date": "2027-02-23",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000061",
@@ -3762,14 +3882,16 @@
       "Matchday": 7,
       "HomeTeamID": "T010",
       "AwayTeamID": "T009",
-      "Date": "2027-02-24T00:00:00",
+      "Date": "2027-02-24",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000062",
@@ -3778,14 +3900,16 @@
       "Matchday": 8,
       "HomeTeamID": "T008",
       "AwayTeamID": "T012",
-      "Date": "2027-02-24T00:00:00",
+      "Date": "2027-02-24",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000063",
@@ -3794,14 +3918,16 @@
       "Matchday": 8,
       "HomeTeamID": "T001",
       "AwayTeamID": "T004",
-      "Date": "2027-04-06T00:00:00",
+      "Date": "2027-03-02",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000064",
@@ -3810,14 +3936,16 @@
       "Matchday": 8,
       "HomeTeamID": "T003",
       "AwayTeamID": "T005",
-      "Date": "2027-04-06T00:00:00",
+      "Date": "2027-03-02",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000065",
@@ -3826,14 +3954,16 @@
       "Matchday": 8,
       "HomeTeamID": "T007",
       "AwayTeamID": "T010",
-      "Date": "2027-04-07T00:00:00",
+      "Date": "2027-03-03",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000066",
@@ -3842,14 +3972,16 @@
       "Matchday": 8,
       "HomeTeamID": "T009",
       "AwayTeamID": "T011",
-      "Date": "2027-04-07T00:00:00",
+      "Date": "2027-03-03",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000067",
@@ -3858,14 +3990,16 @@
       "Matchday": 9,
       "HomeTeamID": "T006",
       "AwayTeamID": "T003",
-      "Date": "2027-04-13T00:00:00",
+      "Date": "2027-03-09",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000068",
@@ -3874,14 +4008,16 @@
       "Matchday": 9,
       "HomeTeamID": "T001",
       "AwayTeamID": "T002",
-      "Date": "2027-04-13T00:00:00",
+      "Date": "2027-03-09",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000069",
@@ -3890,14 +4026,16 @@
       "Matchday": 9,
       "HomeTeamID": "T012",
       "AwayTeamID": "T009",
-      "Date": "2027-04-14T00:00:00",
+      "Date": "2027-03-10",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000070",
@@ -3906,14 +4044,16 @@
       "Matchday": 9,
       "HomeTeamID": "T007",
       "AwayTeamID": "T008",
-      "Date": "2027-04-14T00:00:00",
+      "Date": "2027-03-10",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000071",
@@ -3922,14 +4062,16 @@
       "Matchday": 9,
       "HomeTeamID": "T010",
       "AwayTeamID": "T011",
-      "Date": "2027-04-20T00:00:00",
+      "Date": "2027-03-16",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000072",
@@ -3938,14 +4080,16 @@
       "Matchday": 10,
       "HomeTeamID": "T003",
       "AwayTeamID": "T001",
-      "Date": "2027-04-20T00:00:00",
+      "Date": "2027-03-16",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000073",
@@ -3954,14 +4098,16 @@
       "Matchday": 9,
       "HomeTeamID": "T004",
       "AwayTeamID": "T005",
-      "Date": "2027-04-21T00:00:00",
+      "Date": "2027-03-17",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000074",
@@ -3970,14 +4116,16 @@
       "Matchday": 10,
       "HomeTeamID": "T009",
       "AwayTeamID": "T007",
-      "Date": "2027-04-21T00:00:00",
+      "Date": "2027-03-17",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000075",
@@ -3986,14 +4134,16 @@
       "Matchday": 10,
       "HomeTeamID": "T006",
       "AwayTeamID": "T005",
-      "Date": "2027-04-27T00:00:00",
+      "Date": "2027-03-23",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000076",
@@ -4002,14 +4152,16 @@
       "Matchday": 10,
       "HomeTeamID": "T004",
       "AwayTeamID": "T002",
-      "Date": "2027-04-27T00:00:00",
+      "Date": "2027-03-23",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000077",
@@ -4018,14 +4170,16 @@
       "Matchday": 10,
       "HomeTeamID": "T012",
       "AwayTeamID": "T011",
-      "Date": "2027-04-28T00:00:00",
+      "Date": "2027-03-24",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000078",
@@ -4034,14 +4188,16 @@
       "Matchday": 10,
       "HomeTeamID": "T010",
       "AwayTeamID": "T008",
-      "Date": "2027-04-28T00:00:00",
+      "Date": "2027-03-24",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "Confirmed",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000079",
@@ -4050,14 +4206,16 @@
       "Matchday": "Prelim1",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-04T00:00:00",
+      "Date": "2027-04-06",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000080",
@@ -4066,14 +4224,16 @@
       "Matchday": "Prelim2",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-04T00:00:00",
+      "Date": "2027-04-06",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000081",
@@ -4082,14 +4242,16 @@
       "Matchday": "Prelim3",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-05T00:00:00",
+      "Date": "2027-04-07",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000082",
@@ -4098,14 +4260,16 @@
       "Matchday": "Prelim4",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-05T00:00:00",
+      "Date": "2027-04-07",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000083",
@@ -4114,14 +4278,16 @@
       "Matchday": "QF1",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-11T00:00:00",
+      "Date": "2027-04-13",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000084",
@@ -4130,14 +4296,16 @@
       "Matchday": "QF2",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-11T00:00:00",
+      "Date": "2027-04-13",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000085",
@@ -4146,14 +4314,16 @@
       "Matchday": "QF3",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-12T00:00:00",
+      "Date": "2027-04-14",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000086",
@@ -4162,14 +4332,16 @@
       "Matchday": "QF4",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-12T00:00:00",
+      "Date": "2027-04-14",
       "Kickoff": "21:15:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000087",
@@ -4178,14 +4350,16 @@
       "Matchday": "SF1",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-18T00:00:00",
+      "Date": "2027-04-20",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000088",
@@ -4194,14 +4368,16 @@
       "Matchday": "SF2",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-19T00:00:00",
+      "Date": "2027-04-21",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000089",
@@ -4210,14 +4386,16 @@
       "Matchday": "F",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-05-26T00:00:00",
+      "Date": "2027-04-28",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000090",
@@ -4226,14 +4404,16 @@
       "Matchday": "F",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-06-02T00:00:00",
+      "Date": "2027-05-05",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     },
     {
       "FixtureID": "F00000091",
@@ -4242,14 +4422,16 @@
       "Matchday": "F",
       "HomeTeamID": "TBC",
       "AwayTeamID": "TBC",
-      "Date": "2027-06-09T00:00:00",
+      "Date": "2027-05-12",
       "Kickoff": "20:10:00",
       "Venue": "Infetti 7-a-side Ground",
       "Status": "TBC",
       "HomeScore": null,
       "AwayScore": null,
       "Played": "No",
-      "ForfeitingTeamID": null
+      "ForfeitingTeamID": null,
+      "HomeOwnGoalsBenefited": null,
+      "AwayOwnGoalsBenefited": null
     }
   ],
   "performances": [
@@ -10040,7 +10222,7 @@
       "TeamID": "T007",
       "AppearanceType": "Called Up",
       "Played": "Yes",
-      "Goals": 0,
+      "Goals": 1,
       "YellowCards": 0,
       "RedCards": 0,
       "MOTM": "No",
@@ -10864,7 +11046,7 @@
       "YellowCards": 0,
       "RedCards": 0,
       "MOTM": "No",
-      "GKOTM": "No",
+      "GKOTM": "Yes",
       "GKGoalsConceded": 1,
       "RecordRole": "Player",
       "StaffID": null,
@@ -14360,7 +14542,7 @@
       "TeamID": "T012",
       "AppearanceType": "Called Up",
       "Played": "Yes",
-      "Goals": 1,
+      "Goals": 0,
       "YellowCards": 0,
       "RedCards": 0,
       "MOTM": "No",
@@ -26443,7 +26625,7 @@
       "PersonID": "P00234",
       "TeamID": "T011",
       "Role": "Player",
-      "RegistrationDate": "2026-10-13",
+      "RegistrationDate": "2026-10-12",
       "DeregistrationDate": null,
       "Status": "Active"
     },
@@ -27446,7 +27628,7 @@
       "id": "P00166",
       "role": "Player",
       "APP": 6,
-      "GLS": 0,
+      "GLS": 1,
       "YC": 0,
       "RC": 0,
       "MOTM": 0,
@@ -27454,7 +27636,7 @@
       "GC": 0,
       "GKAPP": 0,
       "CS": 0,
-      "GPG": 0,
+      "GPG": 0.16666666666666666,
       "GC/G": null
     },
     {
@@ -28920,7 +29102,7 @@
       "YC": 0,
       "RC": 0,
       "MOTM": 0,
-      "GKOTM": 2,
+      "GKOTM": 3,
       "GC": 6,
       "GKAPP": 4,
       "CS": 0,
@@ -29156,7 +29338,7 @@
       "id": "P00263",
       "role": "Player",
       "APP": 5,
-      "GLS": 1,
+      "GLS": 0,
       "YC": 0,
       "RC": 0,
       "MOTM": 0,
@@ -29164,7 +29346,7 @@
       "GC": 0,
       "GKAPP": 0,
       "CS": 0,
-      "GPG": 0.2,
+      "GPG": 0,
       "GC/G": null
     },
     {
@@ -37739,7 +37921,7 @@
           "TeamID": "T007",
           "AppearanceType": "Called Up",
           "Played": "Yes",
-          "Goals": 0,
+          "Goals": 1,
           "YellowCards": 0,
           "RedCards": 0,
           "MOTM": "No",
@@ -38693,7 +38875,7 @@
           "YellowCards": 0,
           "RedCards": 0,
           "MOTM": "No",
-          "GKOTM": "No",
+          "GKOTM": "Yes",
           "GKGoalsConceded": 1,
           "RecordRole": "Player",
           "StaffID": null,
@@ -42604,7 +42786,7 @@
           "TeamID": "T012",
           "AppearanceType": "Called Up",
           "Played": "Yes",
-          "Goals": 1,
+          "Goals": 0,
           "YellowCards": 0,
           "RedCards": 0,
           "MOTM": "No",
