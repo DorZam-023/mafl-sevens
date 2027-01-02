@@ -39,7 +39,8 @@
 .sponsor-strip{text-align:center;padding-bottom:24px;margin-bottom:20px;border-bottom:1px solid var(--line)}
 .sponsor-strip h2{margin:0 0 16px;color:var(--gold);font-size:13px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
 .sponsor-list{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px}
-.sponsor-link{display:flex;align-items:center;justify-content:center;width:220px;max-width:100%;padding:12px;background:#fff;border:1px solid var(--line);border-radius:10px;transition:border-color .15s}
-.sponsor-link:hover,.sponsor-link:focus-visible{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:3px}
+.sponsor-link{display:flex;align-items:center;justify-content:center;width:220px;max-width:100%;padding:12px;background:transparent;border:0;border-radius:0;transition:opacity .15s}
+.sponsor-link:hover{opacity:.85}
+.sponsor-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .sponsor-link img{display:block;width:100%;height:90px;object-fit:contain}
 @media(max-width:620px){.sponsor-link{width:190px}.sponsor-link img{height:76px}}
