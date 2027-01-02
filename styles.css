@@ -14,3 +14,23 @@
 @media(max-width:620px){.club-logo{width:24px;height:24px}.team-name{gap:4px}.table-logo,.stat-logo{width:24px;height:24px}.card-logo{width:54px;height:54px}.team-crest{width:56px;height:56px}}
 
 .stat-team{display:block;font-size:.8rem;opacity:.8;margin-top:3px}.stat-phases{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0}.stat-phases label{display:flex;align-items:center;gap:6px}.stat-sort{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px}.stat-sort:focus-visible{outline:2px solid currentColor}
+.v3-integrated #filters{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0}.v3-integrated .panel{overflow:auto;margin:12px 0;padding:16px}.v3-integrated .profile{display:flex;gap:20px;align-items:center}.v3-integrated .portrait{width:100px;height:120px;object-fit:cover;border-radius:8px}.v3-integrated .crest{width:36px;height:36px;object-fit:contain;vertical-align:middle;margin-right:8px}.v3-integrated table{white-space:nowrap;width:100%}.v3-integrated .tiles{display:flex;flex-wrap:wrap;gap:12px}.v3-integrated .tile{padding:14px;background:#eef3f8;border-radius:8px;color:#172334}.v3-integrated .tile b{display:block;font-size:22px}.v3-integrated .competition-filter{padding:10px;border:1px solid #c9d4df;border-radius:6px}.v3-integrated .competition-filter label{display:block;padding:4px}.v3-integrated a,.match a,.table-team a{color:inherit;text-decoration:underline;text-underline-offset:3px}.v3-integrated input,.v3-integrated select,.v3-integrated button{max-width:100%;font:inherit;padding:8px}.site-header nav{flex-wrap:wrap}
+
+.cup-scroll{overflow-x:auto;padding:8px 0 18px}.cup-bracket{display:flex;gap:18px;min-width:max-content;align-items:stretch}.cup-round{width:245px;display:flex;flex-direction:column;gap:12px}.cup-round h3{margin:0;text-align:center;color:var(--gold)}.cup-round-matches{display:flex;flex-direction:column;justify-content:space-around;gap:16px;flex:1}.cup-match{padding:12px;border:1px solid var(--line);border-radius:10px}.cup-meta{font-size:11px;color:var(--muted);padding:5px 0}.cup-team{display:flex;align-items:center;gap:8px;padding:8px 4px}.cup-team span{flex:1}.cup-winner{background:#d4aa0020;color:var(--gold)}.cup-champion{display:flex;align-items:center;gap:8px;border-color:var(--gold)}@media(max-width:600px){.cup-round{width:220px}.cup-bracket{gap:12px}}
+
+/* Compact desktop header; retain the collapsible menu on smaller screens. */
+@media (min-width:1101px){
+  .site-header .header-inner{max-width:1600px;gap:12px;padding-inline:20px}
+  .site-header .brand{flex:0 0 auto;gap:9px}
+  .site-header .brand img{width:54px;height:54px}
+  .site-header .brand strong{font-size:19px;white-space:nowrap}
+  .site-header .brand small{font-size:10px;white-space:nowrap}
+  .site-header nav{flex:1;min-width:0;justify-content:flex-end;flex-wrap:nowrap;gap:2px;overflow-x:auto}
+  .site-header nav a{flex:0 0 auto;white-space:nowrap;font-size:12px;padding:10px 7px}
+}
+@media (min-width:901px) and (max-width:1100px){
+  .site-header .menu-button{display:block}
+  .site-header nav{display:none;position:absolute;top:82px;left:0;right:0;background:#080d33;padding:15px 22px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--gold)}
+  .site-header nav.open{display:flex}
+  .site-header nav a{padding:13px}
+}
