@@ -50,3 +50,6 @@
 
 /* MAFL v3.1 regulations */
 .rules-panel{padding:24px}.rules-panel label{display:block;margin-bottom:8px;color:var(--gold);font-weight:700}.rules-panel select{max-width:100%;margin-bottom:20px}.rules-document{margin-top:16px}.rules-actions{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}.rules-viewer{display:block;width:100%;height:75vh;min-height:450px;background:#fff;border:0;border-radius:8px}@media(max-width:650px){.rules-panel{padding:14px}.rules-viewer{display:none}}
+
+/* Photo gallery */
+.gallery-album{padding:clamp(12px,3vw,24px);min-width:0}.gallery-matches{display:grid;gap:8px;margin:12px 0}.gallery-matches a{overflow-wrap:anywhere}.gallery-frame{display:block;width:100%;max-width:500px;height:735px;border:0;margin:16px auto;background:#fff}.gallery-album .btn{white-space:normal;max-width:100%}.gallery-album [hidden]{display:none!important}
