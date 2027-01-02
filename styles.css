@@ -53,3 +53,4 @@
 
 /* Photo gallery */
 .gallery-album{padding:clamp(12px,3vw,24px);min-width:0}.gallery-matches{display:grid;gap:8px;margin:12px 0}.gallery-matches a{overflow-wrap:anywhere}.gallery-frame{display:block;width:100%;max-width:500px;height:735px;border:0;margin:16px auto;background:#fff}.gallery-album .btn{white-space:normal;max-width:100%}.gallery-album [hidden]{display:none!important}
+.social-news{margin:24px 0;padding:20px}.social-links{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:10px 0}.social-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.social-post{border:1px solid #d5d5df;border-radius:10px;padding:14px;min-width:0;overflow-wrap:anywhere}.social-post img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#f4f4f7;border-radius:6px}.social-caption{white-space:pre-wrap;max-height:12em;overflow:auto}.social-post small{display:block;margin-top:8px}.social-links a{text-decoration:underline}
